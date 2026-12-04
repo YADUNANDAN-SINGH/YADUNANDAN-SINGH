@@ -9,7 +9,7 @@
 
 I speed up data tooling upstream at [c2siorg/DataLoom](https://github.com/c2siorg/dataloom), and build AI that runs on the hardware people already own — a model only where it earns its place, plain code wherever the answer has to be right. · Jammu, India
 
-[**Portfolio**](https://yadunandan-singh.pages.dev/) · [**Writing**](https://medium.com/@yadunandan-ai-dev) · [**LinkedIn**](https://www.linkedin.com/in/yadunandan-singh-ai-dev/) · [**Email**](mailto:yadunandansingh027@gmail.com)
+[**Portfolio**](https://yadunandansingh.com/) · [**Writing**](https://medium.com/@yadunandan-ai-dev) · [**LinkedIn**](https://www.linkedin.com/in/yadunandan-singh-ai-dev/) · [**Email**](mailto:yadunandansingh027@gmail.com)
 
 <br/>
 
