@@ -96,4 +96,4 @@ The direction for my proposal, to be settled with the maintainers:
 
 Also: 1st in Jammu & Kashmir, IndiaSkills 2026–27, Web Technologies.
 
-**Writing:** [How to Find Your First Open Source Project in One Evening](https://medium.com/@yadunandan-ai-dev/how-to-find-your-first-open-source-project-in-one-evening-ab936a19d9dd) · [How Any Agent Works](https://medium.com/@yadunandan-ai-dev/how-any-agent-works-a-technical-deep-dive-4c8d77103f38) · [all articles](https://medium.com/@yadunandan-ai-dev)
+**Writing:** [How to Find Your First Open Source Project in One Evening](https://medium.com/@yadunandan-ai-dev/how-to-find-your-first-open-source-project-in-one-evening-ab936a19d9dd) · [How Any Agent Works](https://medium.com/@yadunandan-ai-dev/how-any-agent-works-a-technical-deep-dive-4c8d77103f38) · [all articles]([https://yadunandansingh.com/blog/](https://yadunandansingh.com/blog/))
